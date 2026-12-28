@@ -1,188 +1,742 @@
 {
-  "updatedAt": "2026-12-27T04:36:00.469Z",
+  "updatedAt": "2026-12-28T04:58:56.273Z",
   "items": [
     {
-      "id": "60b097b5c0fcf18d",
-      "title": "湖南“跨境贸易”加速跑 催生国际青年创业潮",
+      "id": "922ecd74ae549568",
+      "title": "算力平台集中落地 “人工智能+”赋能江西千行百业",
       "category": "finance",
       "region": "domestic",
       "source": "中新网财经",
-      "publishedAt": "2026-12-27T03:44:02.000Z",
+      "publishedAt": "2026-12-28T04:19:23.000Z",
+      "priority": "high",
+      "summary": "中新网南昌12月28日电 (记者 姜涛)华为中国行2026·江西新质生产力峰会27日在南昌举行。会上，江西人工智能计算中心、江西数字集团算力中心集中上线，三大运营商多项算力与智能平台同步发布，一批算力平台集中落地，加速推进“人工智能+”赋能江西千行百业。",
+      "tags": [
+        "国内金融",
+        "经济",
+        "AI"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755889.shtml"
+    },
+    {
+      "id": "254497205c6f1627",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-28T04:04:59.000Z",
       "priority": "normal",
-      "summary": "中新社长沙12月27日电 题：湖南“跨境贸易”加速跑 催生国际青年创业潮",
+      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "tags": [
+        "金融",
+        "市场"
+      ],
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+    },
+    {
+      "id": "88124fc19b957cc6",
+      "title": "A股午评：小过山车日，超3100只个股飘绿，沪指、深指微跌，创业板指收涨",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-28T03:50:53.000Z",
+      "priority": "normal",
+      "summary": "A股午评：小过山车日，超3100只个股飘绿，沪指、深指微跌，创业板指收涨；通信设备领涨，玻璃纤维、CPO大涨；贵金属、汽车、酒类下跌",
       "tags": [
         "国内金融",
         "经济"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755509.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755879.shtml"
     },
     {
-      "id": "8777ce942e1868fc",
-      "title": "涨价、爆单 这一行业月薪过万 急缺人",
+      "id": "86c4af52f695ce33",
+      "title": "圣农集团：把产业链“种”进乡村 让乡亲们在家门口端稳饭碗",
       "category": "finance",
       "region": "domestic",
       "source": "中新网财经",
-      "publishedAt": "2026-12-27T03:24:23.000Z",
+      "publishedAt": "2026-12-28T03:37:19.000Z",
       "priority": "normal",
-      "summary": "随着元旦、春节临近，家政市场迎来一年中的旺季。预约订单持续增长，不少家政公司通过涨时薪、加强跨省劳务协作等方式，保障节前用工稳定。家政员介绍，平常一个月能收入1万元左右，春节期间可以拿到约一万五千元。",
+      "summary": "中新网南平12月28日电 题：圣农集团：把产业链“种”进乡村 让乡亲们在家门口端稳饭碗",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755869.shtml"
+    },
+    {
+      "id": "79257f53cf09baa6",
+      "title": "机器人“卖爆了”，但为何进厂后还“干不了活”？",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-28T03:34:42.000Z",
+      "priority": "normal",
+      "summary": "“两周前刚接待的客户告诉我，他们破产了。”机器人行业的大客户销售李然说。",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755868.shtml"
+    },
+    {
+      "id": "c512b0fa2738fb2d",
+      "title": "爱尔眼科成为跨境眼科医疗的“中国选项”",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-28T03:29:14.000Z",
+      "priority": "normal",
+      "summary": "近年来，越来越多外国友人、海外华人，结伴而来，一站式规划眼健康诊疗行程。他们之中，有把全家眼病一并托付的孟加拉国一家三口，有术后边旅行边就近复查的跨国情侣，还有病情复杂、经子女多方比对之后，专程赴华寻求救治的急症患者。",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755803.shtml"
+    },
+    {
+      "id": "4f77dd8a39f105c1",
+      "title": "粤见先进制造：从工具到原生 AI重塑制造业生产逻辑",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-28T03:28:00.000Z",
+      "priority": "high",
+      "summary": "中新网广州12月28日电 (记者 蔡敏婕)在广州，平均每7秒就有一台空调从位于南沙区的AI原生工厂下线，近两公里的产线贯通铜管加工、整机装配、成品入库与发货全流程；实验室里，智算平台把新药苗头化合物筛选周期从传统12至18个月压缩至1至3个月；服装产业链上，不少中小工厂依托链主企业开放的数字化工具，由被动接单转向数据驱动生产……多点落地的AI应用，正推动广东",
+      "tags": [
+        "国内金融",
+        "经济",
+        "AI"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755866.shtml"
+    },
+    {
+      "id": "f4dd137c966fbfd7",
+      "title": "《机动车号牌自动识别系统》国家标准发布 明年6月1日起实施",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-28T03:27:58.000Z",
+      "priority": "normal",
+      "summary": "中新网12月28日电 据市场监管总局网站消息，近日，市场监管总局(国家标准委)批准发布《机动车号牌自动识别系统》(GB/T 28649—2026)国家标准，将自2027年6月1日起实施。",
       "tags": [
         "国内金融",
         "经济",
         "市场"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755504.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755861.shtml"
     },
     {
-      "id": "7efc6206a1c7d213",
-      "title": "国家推出30项举措促进民营经济高质量发展",
+      "id": "7f087a04e87dc603",
+      "title": "1—11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7%",
       "category": "finance",
       "region": "domestic",
       "source": "中新网财经",
-      "publishedAt": "2026-12-27T02:51:03.000Z",
+      "publishedAt": "2026-12-28T03:27:38.000Z",
       "priority": "normal",
-      "summary": "央视网消息(新闻联播)：国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。这批举措聚焦保障公平竞争、规范涉企执法、依法保护合法权益、完善投融资支持等七个方面。",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755491.shtml"
-    },
-    {
-      "id": "40300abbc3ed8b93",
-      "title": "2026中国经济回眸丨巩固“稳”的基础",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-27T02:42:54.000Z",
-      "priority": "normal",
-      "summary": "“中国经济在复杂环境中保持了总体稳定的发展势头，这种‘稳’，本身就是全球的‘稀缺资源’和最宝贵的资产，特别是在当下动荡不安的世界经济当中显得尤为可贵。”",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755483.shtml"
-    },
-    {
-      "id": "b78428cf5d1f14f4",
-      "title": "各地有序推进高标准农田建设",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-27T02:40:10.000Z",
-      "priority": "normal",
-      "summary": "央视网消息(新闻联播)：各地利用冬闲期，因地制宜加紧推进高标准农田建设，为来年农业丰收夯实基础。",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755482.shtml"
-    },
-    {
-      "id": "98b7f619ab5d8124",
-      "title": "今年以来全国省际贸易持续向好",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-27T02:28:29.000Z",
-      "priority": "normal",
-      "summary": "央视网消息(新闻联播)：国家税务总局发布的最新发票数据显示，今年以来，全国省际贸易持续向好，国内区域间商品要素流动更加顺畅，全国统一大市场建设稳步推进。",
+      "summary": "中新网12月28日电 据国家能源局微信公众号消息，2026年11月，全国各电力交易机构完成交易电量6646亿千瓦时，同比增长21.2%。从交易范围看，省内交易电量5336亿千瓦时，同比增长25.8%；跨省跨区交易电量1310亿千瓦时，同比增长5.5%。从交易品种看，中长期交易电量5699亿千瓦时，现货交易电量947亿千瓦时。绿电交易电量358亿千瓦时，同比增",
       "tags": [
         "国内金融",
         "经济",
         "市场"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755479.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755857.shtml"
     },
     {
-      "id": "bf28c4b9494f2173",
-      "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+      "id": "f836c0c851b0e36a",
+      "title": "从西侯度火种到庄上村绿电——中国“零碳”实践的农村样本",
       "category": "finance",
       "region": "domestic",
       "source": "中新网财经",
-      "publishedAt": "2026-12-27T01:52:59.000Z",
+      "publishedAt": "2026-12-28T03:27:16.000Z",
       "priority": "normal",
-      "summary": "中新网12月27日电 据国家统计局网站消息，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据：",
+      "summary": "聚焦首个“中国零碳村镇示范村”(一)",
       "tags": [
         "国内金融",
         "经济"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755845.shtml"
     },
     {
-      "id": "be59cebd024131c2",
-      "title": "国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+      "id": "90a5d7d9b3062a9a",
+      "title": "转向“研发能力输出” 我国创新药对外授权规模再创新高",
       "category": "finance",
       "region": "domestic",
       "source": "中新网财经",
-      "publishedAt": "2026-12-27T01:33:34.000Z",
+      "publishedAt": "2026-12-28T03:13:27.000Z",
       "priority": "normal",
-      "summary": "中新网12月27日电 据国家统计局网站消息，1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%(按可比口径计算)。",
+      "summary": "年末岁尾，中国创新药出海再传捷报。据第三方行业数据机构统计，截至12月初，2026年我国创新药对外授权潜在交易总金额达到1806亿美元，已经超过2025年全年的1357亿美元。",
       "tags": [
         "国内金融",
         "经济"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755860.shtml"
     },
     {
-      "id": "e21cec1b2aa45bae",
-      "title": "武宜高铁开通一周年 宜昌北站客流超200万",
+      "id": "dabed466e74f1fa7",
+      "title": "元旦将至 消费市场持续升温",
       "category": "finance",
       "region": "domestic",
       "source": "中新网财经",
-      "publishedAt": "2026-12-27T01:15:19.000Z",
+      "publishedAt": "2026-12-28T03:12:27.000Z",
       "priority": "normal",
-      "summary": "中新网武汉12月27电(苏文睿 余哲)2025年12月26日，武宜高铁开通运营，宜昌北站同步投用。一年来，这条高铁不仅改变宜昌出行版图，也为沿线城市承接产业、汇聚人才、拓展文旅市场打开新空间。对宜昌车务段而言，武宜高铁既是运输线，更是服务地方发展的责任线。",
+      "summary": "央视网消息(新闻联播)：元旦将至，各地不断丰富产品供给，节前消费市场持续升温。",
       "tags": [
         "国内金融",
         "经济",
         "市场"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755825.shtml"
     },
     {
-      "id": "abd15e8f11499042",
-      "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
+      "id": "125953860da337de",
+      "title": "工业软件加速突破 筑牢新型工业化底座",
       "category": "finance",
       "region": "domestic",
       "source": "中新网财经",
-      "publishedAt": "2026-12-27T01:08:12.000Z",
-      "priority": "normal",
-      "summary": "中新网广州12月27日电 (记者 郭军)第二届全球变革与中国企业高质量出海论坛26日在暨南大学举行。论坛聚焦华商经济发展与中国企业高质量出海，围绕全球变革下的产业结构演进、产业政策、企业竞争力、品牌全球化和国际化路径等议题展开研讨。",
+      "publishedAt": "2026-12-28T03:09:31.000Z",
+      "priority": "high",
+      "summary": "央视网消息(新闻联播)：今年以来，我国加快推动人工智能同工业软件深度融合，一批工业软件在制造一线落地，加速赋能制造业转型升级。",
       "tags": [
         "国内金融",
-        "经济"
+        "经济",
+        "AI"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755852.shtml"
     },
     {
-      "id": "72945f23f86fea08",
-      "title": "南防铁路钦防段增建二线全线开通",
+      "id": "3c7ecbbeb993096c",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-27T01:06:28.000Z",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-28T02:29:02.000Z",
       "priority": "normal",
-      "summary": "中新网南宁12月27日电(黄有贤 罗婕 陈宙)12月26日5时32分，一列货运列车平稳驶过防城港北站普速场新铺设的股道。以此为标志，防城港北站改造工程圆满完成，南宁至防城港铁路钦州至防城港段增建二线(以下简称“钦防增建二线”)全线贯通，西部陆海新通道运输能力进一步提升。",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
       "tags": [
-        "国内金融",
-        "经济"
+        "金融",
+        "市场"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml"
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
     },
     {
-      "id": "9ed16b4e85276eb4",
-      "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+      "id": "645c1c50532b2f5f",
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
       "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-27T01:04:06.000Z",
-      "priority": "normal",
-      "summary": "中新网重庆12月27日电 (马佳欣)26日，装载两个锂电池储能柜的列车从重庆出发，驶往福建省厦门市东孚站，储能柜抵达后将转海运发往中东地区。",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-28T02:01:54.000Z",
+      "priority": "high",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
       "tags": [
-        "国内金融",
-        "经济"
+        "金融",
+        "市场"
       ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml"
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+    },
+    {
+      "id": "288d91610a8a4442",
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-28T01:54:58.000Z",
+      "priority": "normal",
+      "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+      "tags": [
+        "金融",
+        "市场"
+      ],
+      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
+    },
+    {
+      "id": "9805718d0a2ad6cd",
+      "title": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T01:02:00.000Z",
+      "priority": "high",
+      "summary": "&#x201c;I have no other income beyond Social Security, which I started receiving at 62.&#x201d;",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+    },
+    {
+      "id": "b5613691af47b5a3",
+      "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T00:30:00.000Z",
+      "priority": "high",
+      "summary": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+      "tags": [
+        "市场",
+        "投资",
+        "AI"
+      ],
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+    },
+    {
+      "id": "a84f35ba83c4feea",
+      "title": "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T00:15:00.000Z",
+      "priority": "normal",
+      "summary": "&#x201c;We have been under a rate lock with a major car-insurance company for a couple of years.&#x201d;",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+    },
+    {
+      "id": "10510f02a6187d99",
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-27T22:58:31.000Z",
+      "priority": "high",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "tags": [
+        "金融",
+        "市场",
+        "芯片"
+      ],
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+      "id": "cd576ba723ac5d67",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T22:56:00.000Z",
+      "priority": "normal",
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
+    },
+    {
+      "id": "57d6a6e61e619a11",
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-27T22:45:36.000Z",
+      "priority": "high",
+      "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+      "tags": [
+        "金融",
+        "市场"
+      ],
+      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+    },
+    {
+      "id": "9c96e181c4914d1d",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "priority": "high",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "tags": [
+        "创业",
+        "AI",
+        "软件",
+        "芯片"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "id": "a7b8f479dab71fa4",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "priority": "normal",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+    },
+    {
+      "id": "d03fdc5c998cec2f",
+      "title": "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T21:54:00.000Z",
+      "priority": "normal",
+      "summary": "Our home of 30 years isn&#x2019;t meant for aging in place, but we can&#x2019;t afford to leave it.",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+    },
+    {
+      "id": "63356a9aab5a7af5",
+      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "category": "aerospace",
+      "region": "global",
+      "source": "Spaceflight Now",
+      "publishedAt": "2026-12-27T21:16:14.000Z",
+      "priority": "high",
+      "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to r",
+      "tags": [
+        "火箭",
+        "发射",
+        "航天",
+        "AI"
+      ],
+      "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+    },
+    {
+      "id": "57947eb5a35ba8a2",
+      "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+      "category": "aerospace",
+      "region": "global",
+      "source": "Spaceflight Now",
+      "publishedAt": "2026-12-27T20:55:45.000Z",
+      "priority": "high",
+      "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed ",
+      "tags": [
+        "火箭",
+        "发射",
+        "航天",
+        "AI"
+      ],
+      "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
+    },
+    {
+      "id": "1bb9f4b8416ca7ba",
+      "title": "Elizabeth Holmes has a new legal team",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T20:46:37.000Z",
+      "priority": "normal",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+    },
+    {
+      "id": "8e170930ce66db74",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "priority": "high",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "id": "8017b1d6586c80b8",
+      "title": "The stock market hasn&#x2019;t bottomed yet. Here&#x2019;s why I&#x2019;m buying anyway.",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T18:29:00.000Z",
+      "priority": "high",
+      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories"
+    },
+    {
+      "id": "740459231b1672dc",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T17:18:49.000Z",
+      "priority": "normal",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    },
+    {
+      "id": "27efa4f483e1f51d",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "priority": "high",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at ris",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "id": "2395f1777a1d1bdf",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "priority": "normal",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+    },
+    {
+      "id": "9a8b624de1995f2a",
+      "title": "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T16:45:00.000Z",
+      "priority": "normal",
+      "summary": "&#x201c;I have $164,000 in equity in my home and own a piece of land valued at $60,000.&#x201d;",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+    },
+    {
+      "id": "6d8f48c8eb996dfc",
+      "title": "&#x2018;We&#x2019;ll never run out of money&#x2019;: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T16:25:00.000Z",
+      "priority": "normal",
+      "summary": "&#x201c;My career was in finance, so I am savvier than many about money.&#x201d;",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
+    },
+    {
+      "id": "4a7cab9a2cbcf6cc",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "priority": "normal",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 s",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "id": "26e1249889ffaf92",
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T15:25:00.000Z",
+      "priority": "high",
+      "summary": "Investors are often guilty of the &#x2018;gambler&#x2019;s fallacy.&#x2019; But here&#x2019;s how the odds actually work.",
+      "tags": [
+        "市场",
+        "投资",
+        "AI"
+      ],
+      "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories"
+    },
+    {
+      "id": "acc866fd1788ce6b",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T15:00:00.000Z",
+      "priority": "normal",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "id": "7c3859b2ebca341d",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "priority": "normal",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My s",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件"
+      ],
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
+    },
+    {
+      "id": "58f47530f3e08e65",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-27T13:42:06.000Z",
+      "priority": "high",
+      "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "tags": [
+        "金融",
+        "市场",
+        "AI"
+      ],
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+    },
+    {
+      "id": "ecbfac47afcba565",
+      "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-27T13:06:12.000Z",
+      "priority": "normal",
+      "summary": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技"
+      ],
+      "url": "https://www.solidot.org/story?sid=86270"
+    },
+    {
+      "id": "e4b594f5efa9f41c",
+      "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-27T12:07:29.000Z",
+      "priority": "high",
+      "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技",
+        "AI"
+      ],
+      "url": "https://www.solidot.org/story?sid=86269"
+    },
+    {
+      "id": "13d97235e4463c23",
+      "title": "How China’s EVs became an existential threat to the US",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "priority": "normal",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroi",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件"
+      ],
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+    },
+    {
+      "id": "d5f37baa88e670e4",
+      "title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-27T10:33:06.000Z",
+      "priority": "high",
+      "summary": "对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 月 ",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技",
+        "AI"
+      ],
+      "url": "https://www.solidot.org/story?sid=86267"
+    },
+    {
+      "id": "0100c7130a75c170",
+      "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-27T09:47:53.000Z",
+      "priority": "normal",
+      "summary": "流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。 VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。目前尚不清",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技"
+      ],
+      "url": "https://www.solidot.org/story?sid=86266"
+    },
+    {
+      "id": "c1edbd998b7d2d7d",
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-27T06:00:01.000Z",
+      "priority": "high",
+      "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+      "tags": [
+        "金融",
+        "市场",
+        "AI"
+      ],
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+    },
+    {
+      "id": "961650fe6aaa44d4",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "category": "aerospace",
+      "region": "global",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-27T05:05:00.000Z",
+      "priority": "normal",
+      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! ",
+      "tags": [
+        "NASA",
+        "航天"
+      ],
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
     },
     {
       "id": "1088c21ad7967c5b",
@@ -232,51 +786,6 @@
       "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
     },
     {
-      "id": "d03fdc5c998cec2f",
-      "title": "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T19:58:00.000Z",
-      "priority": "normal",
-      "summary": "Our home of 30 years isn&#x2019;t meant for aging in place, but we can&#x2019;t afford to leave it.",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
-    },
-    {
-      "id": "eec545d8b845ed22",
-      "title": "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T19:30:00.000Z",
-      "priority": "normal",
-      "summary": "&#x201c;Her employer does not offer any retirement plan.&#x201d;",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
-    },
-    {
-      "id": "2031527f4f63beb8",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T19:15:00.000Z",
-      "priority": "normal",
-      "summary": "&#x201c;I cannot get my head around spending.&#x201d;",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-    },
-    {
       "id": "6ef225bede72d1aa",
       "title": "US Navy ship spotted off Cuba as fears of military strike mount",
       "category": "security",
@@ -290,54 +799,6 @@
         "战争安全"
       ],
       "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/"
-    },
-    {
-      "id": "b5613691af47b5a3",
-      "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T18:45:00.000Z",
-      "priority": "high",
-      "summary": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
-      "tags": [
-        "市场",
-        "投资",
-        "AI"
-      ],
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-    },
-    {
-      "id": "7d6654d682de34f7",
-      "title": "It pays to book your spring-break flight now &#x2014; yes, during the holidays &#x2014; if you use this travel hack",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T18:38:00.000Z",
-      "priority": "high",
-      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here&#x2019;s how to protect yourself if airfares drop.",
-      "tags": [
-        "市场",
-        "投资",
-        "AI"
-      ],
-      "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories"
-    },
-    {
-      "id": "f0c5592b8e9c1fcd",
-      "title": "My friend of 35 years is obsessed with other people&#x2019;s mortgages and homes. Should I end the friendship?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T18:30:00.000Z",
-      "priority": "high",
-      "summary": "&#x201c;We&#x2019;re both married, and over the decades we&#x2019;ve raised children.&#x201d;",
-      "tags": [
-        "市场",
-        "投资",
-        "AI"
-      ],
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
     },
     {
       "id": "a2c63a5590a1aa25",
@@ -354,66 +815,6 @@
         "软件"
       ],
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-    },
-    {
-      "id": "10655720cdb548a2",
-      "title": "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T18:15:00.000Z",
-      "priority": "normal",
-      "summary": "&#x201c;All he does is grunt and groan, and give people side-eye and the silent treatment.&#x201d;",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
-    },
-    {
-      "id": "3f52678ee10dc655",
-      "title": "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T18:12:00.000Z",
-      "priority": "normal",
-      "summary": "&#x201c;She makes $40,000 a year, and I make close to $150,000.&#x201d;",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
-    },
-    {
-      "id": "2395f1777a1d1bdf",
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T18:00:00.000Z",
-      "priority": "normal",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
-    },
-    {
-      "id": "6b7f8817b79a68f6",
-      "title": "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-26T17:56:00.000Z",
-      "priority": "normal",
-      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
     },
     {
       "id": "6e43a8875207762b",
@@ -450,35 +851,22 @@
       "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
     },
     {
-      "id": "36ebc8e99fdd8e9b",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "category": "computing",
+      "id": "618dd4f1eb2ff2bb",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "category": "electronics",
       "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-26T15:00:00.000Z",
-      "priority": "normal",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "source": "IEEE Spectrum",
+      "publishedAt": "2026-12-26T15:00:02.000Z",
+      "priority": "high",
+      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound ",
       "tags": [
-        "创业",
+        "电子信息",
+        "工程",
         "AI",
-        "软件"
+        "芯片",
+        "火箭"
       ],
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
-    },
-    {
-      "id": "85bafdc843b475d3",
-      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-26T14:06:01.000Z",
-      "priority": "normal",
-      "summary": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html"
+      "url": "https://spectrum.ieee.org/analog-ai-chips"
     },
     {
       "id": "2a643b6bc63aaa74",
@@ -624,38 +1012,6 @@
       "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
     },
     {
-      "id": "975a45bdb2459b36",
-      "title": "A look back at the European unicorns of 2026",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-25T23:45:00.000Z",
-      "priority": "normal",
-      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
-    },
-    {
-      "id": "a8120882957d1798",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-25T23:25:29.000Z",
-      "priority": "high",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-    },
-    {
       "id": "78e04fb76feab435",
       "title": "好奇号漫游车创造火星表面运行时长记录",
       "category": "computing",
@@ -785,72 +1141,6 @@
       "url": "https://www.solidot.org/story?sid=86256"
     },
     {
-      "id": "1450f636c5c93acb",
-      "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-25T09:16:33.000Z",
-      "priority": "high",
-      "summary": "安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，1",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技",
-        "AI"
-      ],
-      "url": "https://www.solidot.org/story?sid=86255"
-    },
-    {
-      "id": "dac9d7d827a78a39",
-      "title": "英国实体媒介销量大幅增长",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-25T07:44:25.000Z",
-      "priority": "normal",
-      "summary": "可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去年增长 13%，比两年前增长 32%；磁带销量比去年增长 20%，比两年前增长 ",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86254"
-    },
-    {
-      "id": "8d87078c0b14bcc7",
-      "title": "大语言模型会在患者抵触时放弃安全医疗建议",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-25T07:10:33.000Z",
-      "priority": "high",
-      "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技",
-        "AI"
-      ],
-      "url": "https://www.solidot.org/story?sid=86253"
-    },
-    {
-      "id": "257d31981b1db36b",
-      "title": "anacron 自 2025 年 12 月以来的版本被植入了后门",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-25T06:49:11.000Z",
-      "priority": "normal",
-      "summary": "还记得 xz 后门事件吗？一位筋疲力尽的开源项目维护者遇到了一位热心者，没想到这位热心者别有用心。现在 anacron 项目发生了同样的情况，而且这位别有用心的人还成功了。anacron 是一个广泛使用的任务调度器，2025 年 11 月 18 日有人向维护者递交了一个补丁“anacron: Add support for checking scripts”",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86252"
-    },
-    {
       "id": "c10c02235771463e",
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "category": "aerospace",
@@ -864,83 +1154,6 @@
         "航天"
       ],
       "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
-    },
-    {
-      "id": "3db8d5d122aa006d",
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-25T02:26:05.000Z",
-      "priority": "normal",
-      "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-    },
-    {
-      "id": "55d504604f6d1033",
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-25T01:00:01.000Z",
-      "priority": "high",
-      "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-      "tags": [
-        "金融",
-        "市场",
-        "AI"
-      ],
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
-    },
-    {
-      "id": "29484bdb313bd8af",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-25T00:22:25.000Z",
-      "priority": "normal",
-      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-    },
-    {
-      "id": "e837826bda1ffd84",
-      "title": "Business is booming in the year-round Christmas town",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-24T22:35:24.000Z",
-      "priority": "normal",
-      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
-    },
-    {
-      "id": "c556a47a1de8ae24",
-      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-24T22:32:42.000Z",
-      "priority": "high",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
     {
       "id": "1f76b7fe38f63886",
@@ -1022,54 +1235,6 @@
       "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/"
     },
     {
-      "id": "82d1d3a3f3648562",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-24T16:38:02.000Z",
-      "priority": "high",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
-    },
-    {
-      "id": "221d5fba85d45453",
-      "title": "Why tech made us feel insane this year",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-24T16:01:28.000Z",
-      "priority": "high",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-    },
-    {
-      "id": "42591994c18ee3cc",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-24T15:40:17.000Z",
-      "priority": "normal",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
-    },
-    {
       "id": "b543c165d0228558",
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
       "category": "computing",
@@ -1101,37 +1266,6 @@
       "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
     },
     {
-      "id": "ff1d0d2ea57e6394",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "priority": "high",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-    },
-    {
-      "id": "fa1f5772f5d0b139",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-24T14:18:35.000Z",
-      "priority": "normal",
-      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
-    },
-    {
       "id": "3d47c2339fb414b9",
       "title": "Humanoid Robots Take a Step Back From Legs",
       "category": "electronics",
@@ -1145,21 +1279,6 @@
         "工程"
       ],
       "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
-    },
-    {
-      "id": "417c3848475bcac0",
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-24T13:43:10.000Z",
-      "priority": "normal",
-      "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
     },
     {
       "id": "8a7f4ec0d8d7e9b1",
@@ -1177,21 +1296,6 @@
         "AI"
       ],
       "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
-    },
-    {
-      "id": "2309d82791768348",
-      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-24T13:15:01.000Z",
-      "priority": "normal",
-      "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html"
     },
     {
       "id": "ef080b5efb9135a8",
@@ -1224,39 +1328,6 @@
         "科技"
       ],
       "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
-    },
-    {
-      "id": "cb7abed354f4bdb0",
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-24T13:00:00.000Z",
-      "priority": "normal",
-      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of w",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件"
-      ],
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"
-    },
-    {
-      "id": "ee648ce0942bf243",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-24T12:34:55.000Z",
-      "priority": "high",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of o",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件",
-        "AI"
-      ],
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
     },
     {
       "id": "d7da6be3cd6af788",
@@ -1754,22 +1825,6 @@
       "url": "https://spectrum.ieee.org/guarding-from-solar-storms"
     },
     {
-      "id": "4ebade5004bd5676",
-      "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-23T13:15:02.000Z",
-      "priority": "high",
-      "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
-      "tags": [
-        "金融",
-        "市场",
-        "火箭"
-      ],
-      "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
-    },
-    {
       "id": "851b6c3cbcd5c9fe",
       "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
       "category": "electronics",
@@ -1829,53 +1884,6 @@
         "AI"
       ],
       "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/"
-    },
-    {
-      "id": "9dfb5b53f1a16172",
-      "title": "Blog Review: Dec. 23",
-      "category": "electronics",
-      "region": "global",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-23T08:01:00.000Z",
-      "priority": "high",
-      "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor",
-      "tags": [
-        "半导体",
-        "芯片",
-        "AI"
-      ],
-      "url": "https://semiengineering.com/blog-review-dec-23-2/"
-    },
-    {
-      "id": "8270e0a4d36fa19a",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "category": "aerospace",
-      "region": "global",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-23T05:05:00.000Z",
-      "priority": "normal",
-      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each da",
-      "tags": [
-        "NASA",
-        "航天"
-      ],
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
-    },
-    {
-      "id": "cd03dcb461ae6f82",
-      "title": "Interview: How Ras Al Khaimah is preparing for autonomous transport",
-      "category": "automation",
-      "region": "global",
-      "source": "Robotics & Automation News",
-      "publishedAt": "2026-12-23T02:48:27.000Z",
-      "priority": "high",
-      "summary": "Ras Al Khaimah, one of the seven emirates of the United Arab Emirates, is exploring how autonomous vehicles could become part of its public transport network, beginning with contro",
-      "tags": [
-        "机器人",
-        "自动化",
-        "AI"
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/23/interview-how-ras-al-khaimah-is-preparing-for-autonomous-transport/109312/"
     }
   ]
 }
