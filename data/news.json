@@ -1,6 +1,1251 @@
 {
-  "updatedAt": "2026-12-30T05:10:40.215Z",
+  "updatedAt": "2026-12-31T05:14:20.248Z",
   "items": [
+    {
+      "id": "30a53bd1ad057f10",
+      "title": "Is the stock market open on New Year&#x2019;s Eve and New Year&#x2019;s Day?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-31T05:01:00.000Z",
+      "priority": "high",
+      "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year&#x2019;s Day falls on a Friday.",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories"
+    },
+    {
+      "id": "7851172e065ad43c",
+      "title": "2026年12月中国制造业PMI升至49.5%",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T04:46:29.000Z",
+      "priority": "normal",
+      "summary": "中新社北京12月31日电 (记者 王恩博)中国国家统计局2026年12月31日公布，12月份，中国制造业采购经理指数(PMI)为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757828.shtml"
+    },
+    {
+      "id": "3a39aaf07b49e663",
+      "title": "2026“中国大学生自强之星”分享会举行 新东方19年累计助力1.6万余名青年榜样",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:46:19.000Z",
+      "priority": "normal",
+      "summary": "12月29日，2026年“中国大学生自强之星”分享会在天津大学举行。本次活动由团中央基层建设部指导，中国青年报社、中国青少年发展基金会共同主办，共青团天津大学委员会、天津大学学生资助管理中心承办，新东方教育科技集团协办，是面向全国大学生开展的青年榜样选树和自强精神宣传活动。本年度共产生1000名“中国大学生自强之星”个人及100个“中国大学生自强之星”科创团",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757816.shtml"
+    },
+    {
+      "id": "65d095ae6be9fe17",
+      "title": "A股午评：小奇迹日，三大指数集体收涨，超4500只个股飘红",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:45:05.000Z",
+      "priority": "normal",
+      "summary": "A股午评：小奇迹日，三大指数集体收涨，超4500只个股飘红；网络安全概念股爆发，互联网、软件、贵金属大涨；银行、白酒下跌",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757817.shtml"
+    },
+    {
+      "id": "91909211f921f1b9",
+      "title": "2027年手机国补正式退出，华为Mate 90系列率先推出新年补贴",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:44:27.000Z",
+      "priority": "normal",
+      "summary": "12月29日，国家发展改革委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。根据通知，2027年手机品类不再享有全国统一实施的中央财政补贴。补贴几年来，手机等产品的消费潜力已得到较好释放，相关政策已经取得阶段性成效，截至2025年末，家庭平均持有的手机数量达到2.5部，绝大多数家庭的基础手机需求缺口已填补。",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757814.shtml"
+    },
+    {
+      "id": "83f217604e80d155",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-31T03:26:20.000Z",
+      "priority": "normal",
+      "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+      "tags": [
+        "金融",
+        "市场"
+      ],
+      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+    },
+    {
+      "id": "83fd03f7bb5ad12e",
+      "title": "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:24:32.000Z",
+      "priority": "normal",
+      "summary": "中新网12月31日电 据财务部网站消息，为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，国务院关税税则委员会发布公告，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》(税委会公告2",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757787.shtml"
+    },
+    {
+      "id": "2d746fe1446de63d",
+      "title": "沐曦股份CTO杨建：国产算力的下一场竞争，在开发者生态",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:22:58.000Z",
+      "priority": "high",
+      "summary": "当人工智能成为新一轮科技竞争的战略高地，算力自主早已不只是“造得出芯片”。真正的考验在于：国产芯片能否与国产模型彼此适配、共同成长，让国产算力转化为源源不断的智能生产力。",
+      "tags": [
+        "国内金融",
+        "经济",
+        "AI",
+        "芯片"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757804.shtml"
+    },
+    {
+      "id": "fba5a6e2925a8920",
+      "title": "从郑国渠到科技田“关中粮仓”产量创新高背后的密码",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:18:31.000Z",
+      "priority": "normal",
+      "summary": "深冬，渭北寒风掠过崖塬。陕西省渭南市大荔县朝邑镇，被誉为“天下第一仓”的丰图义仓静静矗立。这座清代义仓坐落于关中平原东端、渭河以北陕西核心粮食产区，如今化作研学打卡点，向游人诉说着“丰年储粮、荒年济民”的农耕智慧。",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757783.shtml"
+    },
+    {
+      "id": "2bd46749715c72ea",
+      "title": "海南多措并举吸引航运保险资源集聚",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:14:09.000Z",
+      "priority": "normal",
+      "summary": "中新网海口12月31日电 (张月和)推进航运服务业高质量发展，航运保险是重要支撑。海南省委金融办协调服务处处长付伟华30日在海口表示，海南省委金融办将会同省交通运输厅、省财政厅等相关单位，完善航运保险保障体系，以吸引航运保险资源集聚。",
+      "tags": [
+        "国内金融",
+        "经济",
+        "市场"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757792.shtml"
+    },
+    {
+      "id": "87705c7c1f82b7a2",
+      "title": "2026中国经济回眸｜激活“大”的潜能",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:10:09.000Z",
+      "priority": "normal",
+      "summary": "“我国是有14亿多人口的超大规模市场，多层次差异化的需求潜力巨大。随着经济的持续发展和人民生活水平的提高，商品和服务供给的不断优化，新业态新场景持续涌现，我国消费市场的潜力有望逐步释放。”国家统计局新闻发言人王冠华在国新办10月19日举行的新闻发布会上回答记者提问时这样说。",
+      "tags": [
+        "国内金融",
+        "经济",
+        "市场"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757754.shtml"
+    },
+    {
+      "id": "9e91dc66585623e6",
+      "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T03:00:56.000Z",
+      "priority": "normal",
+      "summary": "问：我们注意到，近日加拿大延长和扩大了对华部分钢铝产品加征关税豁免措施，随后商务部也发布了调整对加拿大反歧视措施的公告。能否介绍相关情况？",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757786.shtml"
+    },
+    {
+      "id": "5f71e579fabe2dc6",
+      "title": "商务部公布调整对加拿大反歧视措施",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T02:57:10.000Z",
+      "priority": "normal",
+      "summary": "中新网12月31日电 据商务部网站消息，商务部31日发布公告，公布调整对加拿大反歧视措施。2025年3月8日，商务部(以下称调查机关)发布2025年第11号公告，公布就加拿大对华相关限制措施进行反歧视调查的裁定并采取反歧视措施。鉴于目前情况发生变化，调查机关决定对反歧视措施进行调整。现将有关事项公告如下：",
+      "tags": [
+        "国内金融",
+        "经济"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757784.shtml"
+    },
+    {
+      "id": "9fe9414d0c28dd09",
+      "title": "高速电子收费车道配套新标准发布 2027年6月1日起实施",
+      "category": "finance",
+      "region": "domestic",
+      "source": "中新网财经",
+      "publishedAt": "2026-12-31T02:56:20.000Z",
+      "priority": "normal",
+      "summary": "中新网12月31日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布《电子收费 车道配套设施技术要求》国家标准(GB/T 28968—2026)，将自2027年6月1日起实施。",
+      "tags": [
+        "国内金融",
+        "经济",
+        "市场"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757763.shtml"
+    },
+    {
+      "id": "0cff8456d2b94ce4",
+      "title": "China's factory activity contracts for a third straight month",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-31T02:42:53.000Z",
+      "priority": "high",
+      "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "tags": [
+        "金融",
+        "市场",
+        "AI"
+      ],
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+      "id": "6b169c4b1250895b",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-31T02:15:00.000Z",
+      "priority": "normal",
+      "summary": "&#x201c;Both of my brothers have struggled with mental illness throughout their lives.&#x201d;",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories"
+    },
+    {
+      "id": "abcdc15b65a8f087",
+      "title": "My brother took in our father &#x2014; but now he&#x2019;s evicting my two sisters from our family home. What can I do?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-31T02:00:00.000Z",
+      "priority": "normal",
+      "summary": "&#x201c;He has given them until March 2027 to move out.&#x201d;",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
+    },
+    {
+      "id": "73a86ff97cce9629",
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+      "category": "security",
+      "region": "global",
+      "source": "Defense News Global",
+      "publishedAt": "2026-12-31T01:47:56.000Z",
+      "priority": "high",
+      "summary": "The White House’s claims that the Havana strikes were necessary to preemptively take out an ‘imminent threat’ could bolster Moscow's arguments for invading Ukraine, Ian Kelly told ",
+      "tags": [
+        "防务",
+        "战争安全",
+        "AI"
+      ],
+      "url": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/"
+    },
+    {
+      "id": "7c32bc89567443aa",
+      "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-31T01:45:00.000Z",
+      "priority": "high",
+      "summary": "&#x201c;I don&#x2019;t like the idea of him being retired while I&#x2019;m still working.&#x201d;",
+      "tags": [
+        "市场",
+        "投资",
+        "AI"
+      ],
+      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories"
+    },
+    {
+      "id": "668d999a3a9da1a3",
+      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-31T00:24:13.000Z",
+      "priority": "high",
+      "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+      "tags": [
+        "金融",
+        "市场",
+        "AI"
+      ],
+      "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
+    },
+    {
+      "id": "67d904d53144f261",
+      "title": "Kering CEO&#x2019;s remarks about &#x2018;crazy&#x2019; consumers show the luxury industry is losing its way",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-31T00:22:00.000Z",
+      "priority": "normal",
+      "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn&#x2019;t care so much about its wealthiest customers.",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories"
+    },
+    {
+      "id": "343a9d57dd64e653",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-30T23:13:14.000Z",
+      "priority": "high",
+      "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "tags": [
+        "金融",
+        "市场",
+        "AI"
+      ],
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
+    },
+    {
+      "id": "96841d53f4b5f364",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T22:59:07.000Z",
+      "priority": "normal",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of ten",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件"
+      ],
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+    },
+    {
+      "id": "a6770e44427906d1",
+      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the &#x2018;tip of the iceberg&#x2019;",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T22:42:00.000Z",
+      "priority": "high",
+      "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+      "tags": [
+        "市场",
+        "投资",
+        "AI"
+      ],
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
+    },
+    {
+      "id": "94bb679db670a61e",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "category": "computing",
+      "region": "global",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-30T21:07:58.000Z",
+      "priority": "normal",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "tags": [
+        "计算机",
+        "科技"
+      ],
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
+    },
+    {
+      "id": "4aec915a3e03b8b8",
+      "title": "Stocks got cheaper in 2026 without falling. But don&#x2019;t get too excited yet.",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T20:21:00.000Z",
+      "priority": "high",
+      "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+      "tags": [
+        "市场",
+        "投资",
+        "AI"
+      ],
+      "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories"
+    },
+    {
+      "id": "d136d3510a059f7e",
+      "title": "2026 NASA Engineering &#038; Safety Center Honor Awards",
+      "category": "aerospace",
+      "region": "global",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-30T20:20:27.000Z",
+      "priority": "high",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaborat",
+      "tags": [
+        "NASA",
+        "航天"
+      ],
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "id": "d4fad7f1562efdd8",
+      "title": "&#x2018;I have no financial safety net&#x2019;: I&#x2019;m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T20:15:00.000Z",
+      "priority": "normal",
+      "summary": "&#x201c;Sometimes I wonder whether wealthier Americans should trade places with people like me.&#x201d;",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories"
+    },
+    {
+      "id": "cb5f06b929e0c20f",
+      "title": "The Trump Administration doesn&#039;t have a science policy; it has four",
+      "category": "computing",
+      "region": "global",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-30T20:12:33.000Z",
+      "priority": "normal",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "tags": [
+        "计算机",
+        "科技"
+      ],
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
+    },
+    {
+      "id": "66c2f89b8b31908d",
+      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T20:11:00.000Z",
+      "priority": "high",
+      "summary": "Annualized revenue run-rate for Palantir&#x2019;s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair&#x20",
+      "tags": [
+        "市场",
+        "投资",
+        "AI"
+      ],
+      "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+    },
+    {
+      "id": "9a8b624de1995f2a",
+      "title": "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "category": "finance",
+      "region": "global",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T20:00:00.000Z",
+      "priority": "normal",
+      "summary": "&#x201c;I have $164,000 in equity in my home and own a piece of land valued at $60,000.&#x201d;",
+      "tags": [
+        "市场",
+        "投资"
+      ],
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+    },
+    {
+      "id": "ba768e69fb8119ac",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-30T19:47:49.000Z",
+      "priority": "high",
+      "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "tags": [
+        "金融",
+        "市场",
+        "AI"
+      ],
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+    },
+    {
+      "id": "495b3cf369601f2a",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "category": "aerospace",
+      "region": "global",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-30T19:21:39.000Z",
+      "priority": "high",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvo",
+      "tags": [
+        "NASA",
+        "航天",
+        "AI"
+      ],
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "id": "8b187759e9aa652c",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "category": "aerospace",
+      "region": "global",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-30T19:07:59.000Z",
+      "priority": "normal",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-she",
+      "tags": [
+        "NASA",
+        "航天"
+      ],
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "id": "0de7db164d9d6986",
+      "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
+      "category": "automation",
+      "region": "global",
+      "source": "Robotics & Automation News",
+      "publishedAt": "2026-12-30T19:00:27.000Z",
+      "priority": "high",
+      "summary": "Much of the investment in humanoid robotics has been driven by the prospect of machines taking on physically demanding or repetitive work. With its new NORA humanoid, Agibot is exp",
+      "tags": [
+        "机器人",
+        "自动化",
+        "AI"
+      ],
+      "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/"
+    },
+    {
+      "id": "e4d62fd22638fa97",
+      "title": "Is Kalshi stacked against the little guy?",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T18:49:46.000Z",
+      "priority": "high",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+    },
+    {
+      "id": "bc25b8d465142e14",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T18:25:25.000Z",
+      "priority": "high",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件",
+        "市场"
+      ],
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+    },
+    {
+      "id": "579d154e21aa5995",
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-30T18:24:15.000Z",
+      "priority": "high",
+      "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "tags": [
+        "金融",
+        "市场",
+        "AI"
+      ],
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+    },
+    {
+      "id": "0be93a1c0da05e54",
+      "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
+      "category": "electronics",
+      "region": "global",
+      "source": "EE Times",
+      "publishedAt": "2026-12-30T18:00:00.000Z",
+      "priority": "high",
+      "summary": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture. The post Can GlobalFoundries Take European-Dev",
+      "tags": [
+        "芯片",
+        "电子工程",
+        "AI",
+        "市场"
+      ],
+      "url": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/"
+    },
+    {
+      "id": "a1addab6e67b3c3b",
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-30T17:39:28.000Z",
+      "priority": "normal",
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "tags": [
+        "金融",
+        "市场"
+      ],
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+    },
+    {
+      "id": "b5201e0bef00d56c",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T17:05:00.000Z",
+      "priority": "normal",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of ",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+    },
+    {
+      "id": "7da3bf2cda7f34c5",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T16:45:00.000Z",
+      "priority": "normal",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+    },
+    {
+      "id": "516b5f09ab1b0c82",
+      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-30T16:35:48.000Z",
+      "priority": "normal",
+      "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+      "tags": [
+        "金融",
+        "市场"
+      ],
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+    },
+    {
+      "id": "a1e43c342345f4b4",
+      "title": "Snowy Chicago",
+      "category": "aerospace",
+      "region": "global",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-30T16:33:12.000Z",
+      "priority": "normal",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orb",
+      "tags": [
+        "NASA",
+        "航天"
+      ],
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/"
+    },
+    {
+      "id": "4374de9d383e551a",
+      "title": "哈勃发现一颗正被母星磁虹吸的行星",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T16:01:27.000Z",
+      "priority": "normal",
+      "summary": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技"
+      ],
+      "url": "https://www.solidot.org/story?sid=86301"
+    },
+    {
+      "id": "b9e720525159ee5d",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T15:43:18.000Z",
+      "priority": "normal",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
+    },
+    {
+      "id": "72badd77296033f4",
+      "title": "SpaceX 计划建造月球通信网络",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T15:40:32.000Z",
+      "priority": "high",
+      "summary": "SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 288 颗绕月球运行的卫星以及 317 颗位",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技",
+        "卫星"
+      ],
+      "url": "https://www.solidot.org/story?sid=86300"
+    },
+    {
+      "id": "d790ec403df2c2ce",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "priority": "high",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
+    {
+      "id": "41f4a66d4985f9c0",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T15:23:46.000Z",
+      "priority": "high",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement i",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件",
+        "AI"
+      ],
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+    },
+    {
+      "id": "1d9594aaa21ea4a4",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "category": "electronics",
+      "region": "global",
+      "source": "IEEE Spectrum",
+      "publishedAt": "2026-12-30T15:00:03.000Z",
+      "priority": "normal",
+      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, ",
+      "tags": [
+        "电子信息",
+        "工程"
+      ],
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027"
+    },
+    {
+      "id": "4a2a24b3eddfa3cc",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "category": "computing",
+      "region": "global",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "priority": "normal",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 se",
+      "tags": [
+        "创业",
+        "AI",
+        "软件"
+      ],
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "id": "5fc5a160f963d71e",
+      "title": "How police reports and witness statements can shape a car accident claim",
+      "category": "automation",
+      "region": "global",
+      "source": "Robotics & Automation News",
+      "publishedAt": "2026-12-30T14:35:41.000Z",
+      "priority": "high",
+      "summary": "Drivers in Rutherfordton, North Carolina, may face uncertainty after a car accident, especially when those involved give conflicting accounts of how the collision happened. On loca",
+      "tags": [
+        "机器人",
+        "自动化",
+        "AI"
+      ],
+      "url": "https://roboticsandautomationnews.com/2026/12/30/how-police-reports-and-witness-statements-can-shape-a-car-accident-claim/109575/"
+    },
+    {
+      "id": "f0071f413f84a8a8",
+      "title": "Still Walking the Rickhouse Just to Find a Single Aging Barrel?",
+      "category": "automation",
+      "region": "global",
+      "source": "Robotics & Automation News",
+      "publishedAt": "2026-12-30T14:33:51.000Z",
+      "priority": "normal",
+      "summary": "Finding a specific aging barrel should take a quick record lookup, not a walk through rows of racks. Yet many distilleries still depend on handwritten maps, spreadsheet notes, or s",
+      "tags": [
+        "机器人",
+        "自动化"
+      ],
+      "url": "https://roboticsandautomationnews.com/2026/12/30/still-walking-the-rickhouse-just-to-find-a-single-aging-barrel/109576/"
+    },
+    {
+      "id": "cbb9f8e25f6fdb74",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "priority": "high",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with th",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件",
+        "AI"
+      ],
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "id": "0b0a94b63d9bc0bf",
+      "title": "What a mobile robot platform has to survive before it reaches an inspection site",
+      "category": "automation",
+      "region": "global",
+      "source": "Robotics & Automation News",
+      "publishedAt": "2026-12-30T14:18:15.000Z",
+      "priority": "normal",
+      "summary": "In 2024 an inspection robot went to work on a normally unmanned Shell platform 175 km offshore. Over six months it recorded 1,997 inspection points, covered 9.33 km and needed no p",
+      "tags": [
+        "机器人",
+        "自动化"
+      ],
+      "url": "https://roboticsandautomationnews.com/2026/12/30/what-a-mobile-robot-platform-has-to-survive-before-it-reaches-an-inspection-site/109572/"
+    },
+    {
+      "id": "cefe7bf109d6bd4d",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "priority": "high",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件",
+        "AI"
+      ],
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
+    },
+    {
+      "id": "1821592ec41d9e84",
+      "title": "From Vibration Monitoring System Alerts to Clear Action",
+      "category": "automation",
+      "region": "global",
+      "source": "Robotics & Automation News",
+      "publishedAt": "2026-12-30T13:55:57.000Z",
+      "priority": "normal",
+      "summary": "An elevated vibration reading creates a question before it creates an answer. The machine may be developing a mechanical problem, operating under a different load, or reporting a m",
+      "tags": [
+        "机器人",
+        "自动化"
+      ],
+      "url": "https://roboticsandautomationnews.com/2026/12/30/from-vibration-monitoring-system-alerts-to-clear-action/109565/"
+    },
+    {
+      "id": "0b12f0f16bec3b53",
+      "title": "Top Tech 2027",
+      "category": "electronics",
+      "region": "global",
+      "source": "IEEE Spectrum",
+      "publishedAt": "2026-12-30T13:51:35.000Z",
+      "priority": "normal",
+      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activ",
+      "tags": [
+        "电子信息",
+        "工程"
+      ],
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/"
+    },
+    {
+      "id": "786eb5964605f962",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-30T13:48:53.000Z",
+      "priority": "high",
+      "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "tags": [
+        "金融",
+        "市场",
+        "AI"
+      ],
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
+    },
+    {
+      "id": "0c1fe03dee3dd743",
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-30T13:25:09.000Z",
+      "priority": "normal",
+      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "tags": [
+        "金融",
+        "市场"
+      ],
+      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+    },
+    {
+      "id": "1a6d905a57bf02b5",
+      "title": "Europe&#8217;s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+      "category": "security",
+      "region": "global",
+      "source": "Defense News Global",
+      "publishedAt": "2026-12-30T13:12:17.000Z",
+      "priority": "normal",
+      "summary": "As Europe continued to spend record amounts on rearmament in 2026, the continent’s defense industry benefited, led by major primes as well as relative newcomers.",
+      "tags": [
+        "防务",
+        "战争安全"
+      ],
+      "url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/"
+    },
+    {
+      "id": "5b91923a499a738f",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "category": "computing",
+      "region": "global",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-30T13:00:27.000Z",
+      "priority": "high",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "tags": [
+        "计算机",
+        "科技",
+        "AI"
+      ],
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+    },
+    {
+      "id": "14b2d5809146cac6",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "priority": "high",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a g",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件",
+        "AI",
+        "芯片"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+      "id": "5db88525716b039b",
+      "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+      "category": "security",
+      "region": "global",
+      "source": "Defense News Global",
+      "publishedAt": "2026-12-30T12:01:16.000Z",
+      "priority": "high",
+      "summary": "The Turkish Ministry of National Defence (MND) announced on Wednesday that the S-400 long-range air defense system acquired from Russia had departed from Turkey.",
+      "tags": [
+        "防务",
+        "战争安全",
+        "AI"
+      ],
+      "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/"
+    },
+    {
+      "id": "35bd4104f8215539",
+      "title": "Prediction markets in 2026: We don&#039;t offer gambling. Judges: Yes you do.",
+      "category": "computing",
+      "region": "global",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-30T12:00:04.000Z",
+      "priority": "high",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "tags": [
+        "计算机",
+        "科技",
+        "AI",
+        "市场"
+      ],
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+    },
+    {
+      "id": "8914a7e818718d3d",
+      "title": "The year AI hacked it all",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "priority": "high",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件",
+        "AI"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    },
+    {
+      "id": "a91c07f5d56266ac",
+      "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
+      "category": "electronics",
+      "region": "global",
+      "source": "EE Times",
+      "publishedAt": "2026-12-30T11:03:30.000Z",
+      "priority": "normal",
+      "summary": "BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline. The post Barcelona Researchers Press f",
+      "tags": [
+        "芯片",
+        "电子工程"
+      ],
+      "url": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/"
+    },
+    {
+      "id": "b0383381971fbc62",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "category": "computing",
+      "region": "global",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "priority": "high",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, ",
+      "tags": [
+        "科技",
+        "软件",
+        "硬件",
+        "AI",
+        "火箭"
+      ],
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "id": "84433ab7f9db14ff",
+      "title": "监控视频拍到熊本地震断层破裂瞬间",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T10:31:22.000Z",
+      "priority": "normal",
+      "summary": "7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛，菲律宾海板块正在此处向欧亚板块下方俯冲。地震产生的地震波撼动整座岛屿，数百栋建筑被毁，39 人遇难。超过 120 万人感受到强烈震动，部分震感远传至韩国。日本东京大学的研究人员拿到了当地居民的监控录像，这也是首次同时拍到地震造成的地表破裂以及伴随而来的震动",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技"
+      ],
+      "url": "https://www.solidot.org/story?sid=86299"
+    },
+    {
+      "id": "e3fba8dc62d41fd5",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "category": "finance",
+      "region": "global",
+      "source": "CNBC Business",
+      "publishedAt": "2026-12-30T10:31:09.000Z",
+      "priority": "normal",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "tags": [
+        "金融",
+        "市场"
+      ],
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+    },
+    {
+      "id": "42160934a5dd2fab",
+      "title": "自然网站恢复上线",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T10:10:56.000Z",
+      "priority": "normal",
+      "summary": "期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超过五天之后恢复了上线。随着最后检查工作的完成，平台其他功能也将陆续恢复。此外，其科研论文的出版将于本周恢复；有关新提交的稿件，将在未来几天提供情况更新。其网络安全团队仍在外部专家的支持下继续调查此次事件。这次网络安全",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技"
+      ],
+      "url": "https://www.solidot.org/story?sid=86298"
+    },
+    {
+      "id": "847e3091281dd11a",
+      "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T10:01:12.000Z",
+      "priority": "high",
+      "summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerb",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技",
+        "AI"
+      ],
+      "url": "https://www.solidot.org/story?sid=86297"
+    },
+    {
+      "id": "441830dbf31dbea6",
+      "title": "原昌宏从围棋中获得 QR 码的灵感",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T09:08:11.000Z",
+      "priority": "normal",
+      "summary": "日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量太少，读取太耗时间。原昌宏从 1992 年起花了两年时间去开发一种全新的二维码。",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技"
+      ],
+      "url": "https://www.solidot.org/story?sid=86296"
+    },
+    {
+      "id": "9313df1de5d4c535",
+      "title": "What This Year&#8217;s Special Reports Say About Where Chips Are Headed",
+      "category": "electronics",
+      "region": "global",
+      "source": "Semiconductor Engineering",
+      "publishedAt": "2026-12-30T08:01:20.000Z",
+      "priority": "high",
+      "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year&#8217;s Special Reports Say About Where Chips Are Headed appeared first ",
+      "tags": [
+        "半导体",
+        "芯片"
+      ],
+      "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/"
+    },
+    {
+      "id": "5b268eb607905c77",
+      "title": "AI 音乐人在 Spotify 上大量流失听众",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T07:43:47.000Z",
+      "priority": "high",
+      "summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨大",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技",
+        "AI"
+      ],
+      "url": "https://www.solidot.org/story?sid=86295"
+    },
+    {
+      "id": "e3ae7582929d3584",
+      "title": "glibc 发现有 26 年历史的无密码本地 root 提权漏洞",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T07:00:55.000Z",
+      "priority": "normal",
+      "summary": "广泛使用的 GNU libc 库（glibc）被发现了一个有 26 年历史的、无需密码就能在本地获得 root 权限的漏洞。 问题的根源是 glibc 对环境变量 OUTPUT_CHARSET 的处理不当，组合其它缺陷，攻击者很容易就能获得 root 权限。使用 glibc 的发行版 Debian、Ubuntu、RHEL、Fedora、Amazon Linu",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技"
+      ],
+      "url": "https://www.solidot.org/story?sid=86294"
+    },
+    {
+      "id": "99ff2ead114f73df",
+      "title": "手机平板冰箱电视等 2027 年不再有补贴",
+      "category": "computing",
+      "region": "domestic",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30T05:43:46.000Z",
+      "priority": "normal",
+      "summary": "中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。随着全国统一补贴退出，厂商需",
+      "tags": [
+        "计算机",
+        "开源",
+        "科技"
+      ],
+      "url": "https://www.solidot.org/story?sid=86293"
+    },
+    {
+      "id": "434efb255fd6e4f1",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "category": "aerospace",
+      "region": "global",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-30T05:05:00.000Z",
+      "priority": "normal",
+      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "tags": [
+        "NASA",
+        "航天"
+      ],
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "id": "f50d4f962dde93ae",
+      "title": "Counting Down to 2027: Two",
+      "category": "aerospace",
+      "region": "global",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "priority": "normal",
+      "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "tags": [
+        "NASA",
+        "航天"
+      ],
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
+    },
     {
       "id": "0be12005835f18db",
       "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -16,266 +1261,6 @@
         "AI"
       ],
       "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
-    },
-    {
-      "id": "eb18403b235fe2fa",
-      "title": "天津港年货物吞吐量首次突破6亿吨",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T04:42:54.000Z",
-      "priority": "normal",
-      "summary": "中新社天津12月30日电 (记者 王君妍)记者12月30日从天津市交通运输委员会获悉，截至当日8时，天津港2026年货物吞吐量突破6亿吨，创历史新高。",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757171.shtml"
-    },
-    {
-      "id": "b8c9694ad563818f",
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-30T04:38:07.000Z",
-      "priority": "high",
-      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-      "tags": [
-        "金融",
-        "市场",
-        "AI"
-      ],
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
-    },
-    {
-      "id": "e3fba8dc62d41fd5",
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-30T04:37:33.000Z",
-      "priority": "normal",
-      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
-    },
-    {
-      "id": "7fe35834fc6cba03",
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-30T04:09:25.000Z",
-      "priority": "high",
-      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-      "tags": [
-        "金融",
-        "市场",
-        "AI"
-      ],
-      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
-    },
-    {
-      "id": "f320d1260edf45c0",
-      "title": "山东民企踏浪“闯三关” 潮起处见儒商底色",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T04:04:56.000Z",
-      "priority": "normal",
-      "summary": "中新网济南12月30日电 (吕妍)回望2026年，齐鲁大地民营经济的活力，藏在坚守与求变之中。作为稳增长、促创新、拓开放的重要力量，山东民营企业承儒商之道，闯“创新关”“出海关”“传承关”，三条赛道同步发力，以守正出新的儒商底色，书写变局之下的破局答卷。",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757156.shtml"
-    },
-    {
-      "id": "0de64cc9894813af",
-      "title": "30项举措为民营企业破壁垒强预期",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:41:20.000Z",
-      "priority": "normal",
-      "summary": "近日，国家发展改革委等7部门联合印发《关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知》(以下简称《通知》)，围绕保障公平竞争、规范涉企执法、依法保护合法权益、完善投资融资支持机制、优化涉企服务、引导提升治理水平、营造浓厚氛围7个方面提出30项针对性务实举措，进一步稳定预期、提振信心。",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757063.shtml"
-    },
-    {
-      "id": "6abf048408617ced",
-      "title": "A股午评：超4600只个股飘绿，三大指数集体收跌",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:36:24.000Z",
-      "priority": "high",
-      "summary": "A股午评：超4600只个股飘绿，三大指数集体收跌；锂电池概念爆发，汽车、酒类、保险、银行上涨，通信设备、半导体下挫",
-      "tags": [
-        "国内金融",
-        "经济",
-        "芯片"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757141.shtml"
-    },
-    {
-      "id": "59a95dc618425fec",
-      "title": "工信部批准《汽车动力系统控制芯片技术规范》等200项行业标准",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:25:53.000Z",
-      "priority": "high",
-      "summary": "中新网12月30日电 据工业和信息化部网站消息，近日，工业和信息化部批准《汽车动力系统控制芯片技术规范》等200项行业标准。其中，化工行业7项、黑色冶金行业8项、有色金属行业5项、黄金行业1项、建材行业9项、稀土行业10项、机械行业42项、汽车行业20项、航空行业19项、轻工行业55项、电子行业24项。批准《通用汽油机 第1部分：技术规范》等9项行业标准外文",
-      "tags": [
-        "国内金融",
-        "经济",
-        "芯片"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757072.shtml"
-    },
-    {
-      "id": "4deee0aba70eb138",
-      "title": "共享发展：让改革发展成果更多更公平惠及人民",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:24:05.000Z",
-      "priority": "normal",
-      "summary": "大国工匠向“新”而行(五)",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757126.shtml"
-    },
-    {
-      "id": "9bbcfb72fc4eb46a",
-      "title": "在开放共享中强信心",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:23:15.000Z",
-      "priority": "normal",
-      "summary": "在开放共享中强信心(人民时评)",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757123.shtml"
-    },
-    {
-      "id": "31f7a5b63dbfe6bf",
-      "title": "长沙2027年GDP预期增速3.5%左右",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:19:41.000Z",
-      "priority": "normal",
-      "summary": "中新网北京12月30日电(记者 查志远)12月29日，长沙市第十七届人民代表大会第一次会议开幕。政府工作报告提出，2027年长沙市经济社会发展主要预期目标是：地区生产总值增长3.5%左右，在实际工作中努力争取更好结果；地方一般公共预算收入增长2%；规模以上工业增加值增长5%左右；固定资产投资止跌回稳；社会消费品零售总额增长3%；进出口总额增长5%以上。",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757119.shtml"
-    },
-    {
-      "id": "7b0182b24dd15d99",
-      "title": "西藏资本市场举行合规廉洁文化知识竞赛活动",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:09:04.000Z",
-      "priority": "normal",
-      "summary": "中新网拉萨12月30日电 (卢鑫)由西藏证监局指导，西藏自治区证券业协会主办，东方财富证券股份有限公司承办的“践行中国特色金融文化暨西藏资本市场合规廉洁文化知识竞赛活动”29日在拉萨举行。",
-      "tags": [
-        "国内金融",
-        "经济",
-        "市场"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757101.shtml"
-    },
-    {
-      "id": "f2361dc2e2ad82cf",
-      "title": "专家：2027年“两新”政策重在精准提效",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:06:26.000Z",
-      "priority": "normal",
-      "summary": "中新网北京12月30日电 (记者 赵建华)国家发展改革委、财政部近日印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》(下称《通知》)，设备更新聚焦民生改善、绿色低碳、产业升级、安全韧性，消费品以旧换新突出精准化精细化。国家发展改革委国家信息中心经济预测部政策仿真实验室主任肖宏伟接受采访时表示，2027年“两新”政策重点放在精准上，衡量政策关",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757100.shtml"
-    },
-    {
-      "id": "4dc85c5d42186625",
-      "title": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T03:04:56.000Z",
-      "priority": "normal",
-      "summary": "记者今天从国家标准委了解到，2027年1月1日起，《智能网联汽车 组合驾驶辅助系统安全要求》强制性国家标准将实施。",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757102.shtml"
-    },
-    {
-      "id": "38b02bcafb652320",
-      "title": "化存量防增量 更好统筹发展和安全",
-      "category": "finance",
-      "region": "domestic",
-      "source": "中新网财经",
-      "publishedAt": "2026-12-30T02:58:40.000Z",
-      "priority": "normal",
-      "summary": "化存量防增量 更好统筹发展和安全(稳中求进，做好2027年经济工作)",
-      "tags": [
-        "国内金融",
-        "经济"
-      ],
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757076.shtml"
-    },
-    {
-      "id": "6b169c4b1250895b",
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T01:45:00.000Z",
-      "priority": "normal",
-      "summary": "&#x201c;Both of my brothers have struggled with mental illness throughout their lives.&#x201d;",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories"
-    },
-    {
-      "id": "39663d5b101b6f03",
-      "title": "Dow and S&P 500 see their first &#x2018;death crosses&#x2019; since April 2025",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T01:33:00.000Z",
-      "priority": "normal",
-      "summary": "The &#x2018;death cross&#x2019; is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
     },
     {
       "id": "a23f30855a2a681a",
@@ -325,36 +1310,6 @@
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
-      "id": "abcdc15b65a8f087",
-      "title": "My brother kindly took in our father &#x2014; but now he&#x2019;s evicting my sisters from our family home. What can I do?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "priority": "normal",
-      "summary": "&#x201c;He has given them until March 2027 to move out.&#x201d;",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
-    },
-    {
-      "id": "b53704957f5cb295",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T23:45:00.000Z",
-      "priority": "normal",
-      "summary": "&#x201c;It&#x2019;s far easier to live off a pile of money than to wonder if you will even earn that pile.&#x201d;",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
-    },
-    {
       "id": "5138f338ef817765",
       "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
       "category": "computing",
@@ -387,20 +1342,20 @@
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
     },
     {
-      "id": "349674d7857b6ff9",
-      "title": "AI&#x2019;s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "category": "finance",
+      "id": "9970e3dd84221b9d",
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "category": "electronics",
       "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T23:11:00.000Z",
+      "source": "IEEE Spectrum",
+      "publishedAt": "2026-12-29T23:09:36.000Z",
       "priority": "high",
-      "summary": "Some experts see the coming hearings as just &#x2018;political theater,&#x2019; while others say new AI safety regulations could actually help Big Tech by raising costs for their r",
+      "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly a",
       "tags": [
-        "市场",
-        "投资",
+        "电子信息",
+        "工程",
         "AI"
       ],
-      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories"
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
     },
     {
       "id": "f8c877cc7fa48dc0",
@@ -436,22 +1391,6 @@
       "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
     },
     {
-      "id": "dc7033dcabc9dc5a",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-29T21:53:43.000Z",
-      "priority": "high",
-      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "tags": [
-        "金融",
-        "市场",
-        "AI"
-      ],
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
-    },
-    {
       "id": "674c21a8ac0c51b3",
       "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
       "category": "aerospace",
@@ -467,22 +1406,6 @@
         "AI"
       ],
       "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/"
-    },
-    {
-      "id": "e39d2f6c83ca6a6e",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-29T21:08:46.000Z",
-      "priority": "high",
-      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "tags": [
-        "金融",
-        "市场",
-        "AI"
-      ],
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
     },
     {
       "id": "563251f0e3fa891e",
@@ -640,36 +1563,6 @@
       "url": "https://roboticsandautomationnews.com/2026/12/29/archon-robotics-develops-whole-body-teleoperation-and-wearable-robot-training-system/109494/"
     },
     {
-      "id": "2b393ecdddfbfda4",
-      "title": "Foundry Robotics secures $40 million in debt financing to expand autonomous manufacturing",
-      "category": "automation",
-      "region": "global",
-      "source": "Robotics & Automation News",
-      "publishedAt": "2026-12-29T19:54:26.000Z",
-      "priority": "normal",
-      "summary": "Foundry Robotics has secured $40 million in debt financing from Erebor Bank to expand its autonomous assembly factory in Emeryville, California, and increase its manufacturing work",
-      "tags": [
-        "机器人",
-        "自动化"
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/29/foundry-robotics-secures-40-million-in-debt-financing-to-expand-autonomous-manufacturing/109493/"
-    },
-    {
-      "id": "10c9d60a469e5980",
-      "title": "LG Innotek to unveil robotic hand and vision sensing technologies at CES",
-      "category": "automation",
-      "region": "global",
-      "source": "Robotics & Automation News",
-      "publishedAt": "2026-12-29T19:47:19.000Z",
-      "priority": "normal",
-      "summary": "LG Innotek will introduce a range of technologies for robotic manipulation and perception at CES 2027, including camera modules for humanoid hands and an intelligent robotic hand i",
-      "tags": [
-        "机器人",
-        "自动化"
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/29/lg-innotek-to-unveil-robotic-hand-and-vision-sensing-technologies-at-ces/109492/"
-    },
-    {
       "id": "9f757dfb8f1d944a",
       "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
       "category": "computing",
@@ -684,69 +1577,6 @@
         "软件"
       ],
       "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
-    },
-    {
-      "id": "3b2de6d507de878c",
-      "title": "Doosan Robotics develops AI-powered autonomous sanding system",
-      "category": "automation",
-      "region": "global",
-      "source": "Robotics & Automation News",
-      "publishedAt": "2026-12-29T19:44:22.000Z",
-      "priority": "high",
-      "summary": "Doosan Robotics has developed an AI-powered robotic sanding system designed to identify workpieces, calculate appropriate finishing parameters and inspect the results of the operat",
-      "tags": [
-        "机器人",
-        "自动化",
-        "AI"
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/29/doosan-robotics-develops-ai-powered-autonomous-sanding-system/109491/"
-    },
-    {
-      "id": "541977f87b487c9a",
-      "title": "Robbyant raises $840 million to develop embodied AI foundation models",
-      "category": "automation",
-      "region": "global",
-      "source": "Robotics & Automation News",
-      "publishedAt": "2026-12-29T19:41:54.000Z",
-      "priority": "high",
-      "summary": "Robbyant has closed a RMB 6 billion (approximately $840 million) Series A financing round to fund the development of artificial intelligence foundation models for robots and expand",
-      "tags": [
-        "机器人",
-        "自动化",
-        "AI"
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/29/robbyant-raises-840-million-to-develop-embodied-ai-foundation-models/109490/"
-    },
-    {
-      "id": "fc5f08d3727a75b3",
-      "title": "NGK says AI reduces industrial kiln-loading planning time by approximately 95 percent",
-      "category": "automation",
-      "region": "global",
-      "source": "Robotics & Automation News",
-      "publishedAt": "2026-12-29T19:40:01.000Z",
-      "priority": "high",
-      "summary": "Japanese ceramics manufacturer NGK says it has reduced the time needed to plan the placement of products in industrial firing kilns from approximately three hours to 10 minutes usi",
-      "tags": [
-        "机器人",
-        "自动化",
-        "AI"
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/29/ngk-says-ai-reduces-industrial-kiln-loading-planning-time-by-approximately-95-percent/109434/"
-    },
-    {
-      "id": "6b7f8817b79a68f6",
-      "title": "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T19:33:00.000Z",
-      "priority": "normal",
-      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
     },
     {
       "id": "7134212832579ddf",
@@ -764,37 +1594,6 @@
       "url": "https://spectrum.ieee.org/teen-mentors-stem-research"
     },
     {
-      "id": "c897bc79aad0e9f4",
-      "title": "Net-zero economy? GDP could show no growth at the end of 2026 &#x2014; but don&#x2019;t be fooled.",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T18:43:00.000Z",
-      "priority": "normal",
-      "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories"
-    },
-    {
-      "id": "ab17fde7e1eba69a",
-      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-29T18:28:32.000Z",
-      "priority": "high",
-      "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-      "tags": [
-        "金融",
-        "市场",
-        "AI"
-      ],
-      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html"
-    },
-    {
       "id": "23cc1782141a0adf",
       "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
       "category": "computing",
@@ -808,22 +1607,6 @@
         "科技"
       ],
       "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
-    },
-    {
-      "id": "bf2cd7d08246cda1",
-      "title": "What if there&#x2019;s no &#x2018;Santa Claus rally&#x2019; again this year? Why investors shouldn&#x2019;t panic about 2027.",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T18:05:00.000Z",
-      "priority": "high",
-      "summary": "Stock-market declines between Christmas and New Year&#x2019;s aren&#x2019;t the kiss of death",
-      "tags": [
-        "市场",
-        "投资",
-        "AI"
-      ],
-      "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories"
     },
     {
       "id": "c0a1cad4a4dd6ab7",
@@ -841,67 +1624,6 @@
         "卫星"
       ],
       "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
-    },
-    {
-      "id": "28d25b5b29201cdc",
-      "title": "Want to work less but not ready to retire? Here&#x2019;s how to make the shift.",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T17:52:00.000Z",
-      "priority": "normal",
-      "summary": "Author of &#x201c;The Shift Playbook&#x201d; and others who have made the switch share their advice on this big move.",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories"
-    },
-    {
-      "id": "8ee65c6c458452ce",
-      "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-      "category": "finance",
-      "region": "global",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T17:26:00.000Z",
-      "priority": "normal",
-      "summary": "Aptiv&#x2019;s stock selloff this year just got it booted from the S&P 500 &#x2014; it is going all the way down to the S&P SmallCap 600.",
-      "tags": [
-        "市场",
-        "投资"
-      ],
-      "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories"
-    },
-    {
-      "id": "81c653593d117861",
-      "title": "Amazon shares are doing something unusual",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-29T16:55:33.000Z",
-      "priority": "normal",
-      "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
-    },
-    {
-      "id": "82d1f36800bd9521",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T16:30:00.000Z",
-      "priority": "normal",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through D",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件"
-      ],
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale"
     },
     {
       "id": "7499833cc40e0b6b",
@@ -937,23 +1659,6 @@
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
     },
     {
-      "id": "9b6ce95c127bad81",
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T16:04:50.000Z",
-      "priority": "high",
-      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Woot",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件",
-        "火箭"
-      ],
-      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard"
-    },
-    {
       "id": "443f6905c59f1337",
       "title": "世界最大光学望远镜完成首次圆顶半圈转动",
       "category": "computing",
@@ -983,38 +1688,6 @@
         "电子工程"
       ],
       "url": "https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate/"
-    },
-    {
-      "id": "7a0259484ca0b054",
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-29T16:00:00.000Z",
-      "priority": "normal",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
-    },
-    {
-      "id": "bb7cf6f444d239b9",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "priority": "high",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and w",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
     },
     {
       "id": "56827511e913a271",
@@ -1080,22 +1753,6 @@
       "url": "https://spectrum.ieee.org/moon-radio-spectrum"
     },
     {
-      "id": "fde804898d229b1b",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "priority": "normal",
-      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterpris",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
-    },
-    {
       "id": "af639235ff0bcb4a",
       "title": "中国在 2026 年完成 99 次发射",
       "category": "computing",
@@ -1113,22 +1770,6 @@
       "url": "https://www.solidot.org/story?sid=86290"
     },
     {
-      "id": "029e4a9283a5f433",
-      "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-29T14:12:06.000Z",
-      "priority": "high",
-      "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
-      "tags": [
-        "金融",
-        "市场",
-        "AI"
-      ],
-      "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html"
-    },
-    {
       "id": "b5a7e0dcf9a4b703",
       "title": "The South China Sea cauldron threatens to boil over",
       "category": "security",
@@ -1142,90 +1783,6 @@
         "战争安全"
       ],
       "url": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/"
-    },
-    {
-      "id": "868ea78186af521b",
-      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-29T14:03:05.000Z",
-      "priority": "high",
-      "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
-      "tags": [
-        "金融",
-        "市场",
-        "AI"
-      ],
-      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
-    },
-    {
-      "id": "d51189b95f3e00fe",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "priority": "high",
-      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the ",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件",
-        "AI"
-      ],
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review"
-    },
-    {
-      "id": "28ab2c2be65d7322",
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "priority": "normal",
-      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounder",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件"
-      ],
-      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
-    },
-    {
-      "id": "91e4d69ff76f2535",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T13:57:14.000Z",
-      "priority": "high",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change onl",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件",
-        "AI"
-      ],
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-    },
-    {
-      "id": "3ba661eb3d035273",
-      "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-29T13:16:11.000Z",
-      "priority": "high",
-      "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技",
-        "AI",
-        "市场"
-      ],
-      "url": "https://www.solidot.org/story?sid=86289"
     },
     {
       "id": "5d6ba2c1d2eeda0c",
@@ -1243,55 +1800,6 @@
       "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
     },
     {
-      "id": "6577ca1e06b83efc",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "priority": "high",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable do",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件"
-      ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
-    },
-    {
-      "id": "0c742d8bacd1e99a",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "priority": "high",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was ",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件",
-        "AI"
-      ],
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-    },
-    {
-      "id": "d30d2dde5833fce3",
-      "title": "拒绝退休的 NetBSD",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-29T12:53:21.000Z",
-      "priority": "normal",
-      "summary": "NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD 项目源自 1993 年四名程序员对于 ",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86288"
-    },
-    {
       "id": "5a9f6d12c2565036",
       "title": "Film Technica: Our top picks for the best films of 2026",
       "category": "computing",
@@ -1305,54 +1813,6 @@
         "科技"
       ],
       "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
-    },
-    {
-      "id": "be538502a6f0ba97",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "category": "computing",
-      "region": "global",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "priority": "normal",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been",
-      "tags": [
-        "科技",
-        "软件",
-        "硬件"
-      ],
-      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"
-    },
-    {
-      "id": "937de6a01e5b8cbc",
-      "title": "LinkedIn 变成约会平台",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-29T10:10:06.000Z",
-      "priority": "normal",
-      "summary": "职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一位加拿大女性在接受采访时表示。她提到 L",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86287"
-    },
-    {
-      "id": "cfd07ba2a4a09e6d",
-      "title": "《城市之光》将进入公有领域",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-29T09:20:38.000Z",
-      "priority": "normal",
-      "summary": "每年都会有一批新作品进入公有领域，根据不同国家的版权政策：美国是作品发表 95 年之后，这意味着 1931 年发表的作品将于 2027 年进入公有领域；英国、澳大利亚等国是作者去世 70 年后，即 1956 年去世的作者作品进入公有领域；包括中国在内的亚洲多国是作者去世后 50 年，即 1976 年去世者的作品将进入公有领域。以美国为例，卓别林的《城市之光》",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86285"
     },
     {
       "id": "a7267264f823f736",
@@ -1371,22 +1831,6 @@
       "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/"
     },
     {
-      "id": "6e224ccaf19ded7b",
-      "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-29T08:51:39.000Z",
-      "priority": "normal",
-      "summary": "时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动（REM）睡眠的每日偏差。结果显示，睡眠",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86284"
-    },
-    {
       "id": "4d6b88c024315083",
       "title": "Semiconductor Engineering&#8217;s Top Tech Videos",
       "category": "electronics",
@@ -1401,54 +1845,6 @@
         "AI"
       ],
       "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/"
-    },
-    {
-      "id": "0c4fca92c56796dd",
-      "title": "MIT 工程师将塑料垃圾变成食品原料",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-29T07:29:34.000Z",
-      "priority": "normal",
-      "summary": "MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86283"
-    },
-    {
-      "id": "0b0e04e4df721ac4",
-      "title": "Linux Man pages 再次因缺乏资金停止维护",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-29T06:04:36.000Z",
-      "priority": "normal",
-      "summary": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages ",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86282"
-    },
-    {
-      "id": "e06c51a30bae1e24",
-      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-29T05:37:33.000Z",
-      "priority": "normal",
-      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技"
-      ],
-      "url": "https://www.solidot.org/story?sid=86281"
     },
     {
       "id": "3035d8a7440540de",
@@ -1495,397 +1891,6 @@
         "AI"
       ],
       "url": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/"
-    },
-    {
-      "id": "4a88641551057326",
-      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
-      "category": "electronics",
-      "region": "global",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-28T22:41:38.000Z",
-      "priority": "high",
-      "summary": "A new technical paper titled “ALDTwin &#8211; A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing”",
-      "tags": [
-        "半导体",
-        "芯片",
-        "AI"
-      ],
-      "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/"
-    },
-    {
-      "id": "1e459f36133d6135",
-      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
-      "category": "electronics",
-      "region": "global",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-28T22:32:18.000Z",
-      "priority": "high",
-      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of Californi",
-      "tags": [
-        "半导体",
-        "芯片"
-      ],
-      "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/"
-    },
-    {
-      "id": "a5afb46d3620af15",
-      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-28T22:30:28.000Z",
-      "priority": "high",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber thre",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-    },
-    {
-      "id": "d26b8a181b0b9d9c",
-      "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
-      "category": "electronics",
-      "region": "global",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-28T22:22:59.000Z",
-      "priority": "high",
-      "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding ",
-      "tags": [
-        "半导体",
-        "芯片",
-        "AI"
-      ],
-      "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/"
-    },
-    {
-      "id": "876af01975b40fe1",
-      "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
-      "category": "electronics",
-      "region": "global",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-28T22:16:42.000Z",
-      "priority": "high",
-      "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (",
-      "tags": [
-        "半导体",
-        "芯片"
-      ],
-      "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/"
-    },
-    {
-      "id": "e152d0bdf7af105e",
-      "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
-      "category": "electronics",
-      "region": "global",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-28T22:08:54.000Z",
-      "priority": "normal",
-      "summary": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autore",
-      "tags": [
-        "半导体",
-        "芯片"
-      ],
-      "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/"
-    },
-    {
-      "id": "35ca2ea8303e306c",
-      "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
-      "category": "electronics",
-      "region": "global",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-28T21:56:34.000Z",
-      "priority": "normal",
-      "summary": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern Californ",
-      "tags": [
-        "半导体",
-        "芯片"
-      ],
-      "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/"
-    },
-    {
-      "id": "715341ca9e3e2edb",
-      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
-      "category": "electronics",
-      "region": "global",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-28T21:46:35.000Z",
-      "priority": "normal",
-      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Ab",
-      "tags": [
-        "半导体",
-        "芯片"
-      ],
-      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/"
-    },
-    {
-      "id": "89a3a6fec92336ef",
-      "title": "Can a word-guessing game keep AI under control?",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-28T21:27:00.000Z",
-      "priority": "high",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "tags": [
-        "创业",
-        "AI",
-        "软件"
-      ],
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-    },
-    {
-      "id": "4aeca8392534d160",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "category": "computing",
-      "region": "global",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-28T21:24:37.000Z",
-      "priority": "high",
-      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is sep",
-      "tags": [
-        "创业",
-        "AI",
-        "软件",
-        "芯片"
-      ],
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
-    },
-    {
-      "id": "c1e338e4e327d6ce",
-      "title": "Trump&#039;s attempts to prop up coal aren&#039;t working",
-      "category": "computing",
-      "region": "global",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T21:06:04.000Z",
-      "priority": "normal",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-      "tags": [
-        "计算机",
-        "科技"
-      ],
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
-    },
-    {
-      "id": "7a31939b71a37070",
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "category": "aerospace",
-      "region": "global",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-28T20:58:44.000Z",
-      "priority": "normal",
-      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space explorati",
-      "tags": [
-        "NASA",
-        "航天"
-      ],
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
-    },
-    {
-      "id": "d7b25c26784c17fa",
-      "title": "The housing market is still struggling, but prices keep rising. Here's why",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-28T19:56:55.000Z",
-      "priority": "high",
-      "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
-    },
-    {
-      "id": "e8592df635a006d2",
-      "title": "Scientists turned fish cells into lasers",
-      "category": "computing",
-      "region": "global",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T19:35:02.000Z",
-      "priority": "normal",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-      "tags": [
-        "计算机",
-        "科技"
-      ],
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
-    },
-    {
-      "id": "75d3931d666b7725",
-      "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
-      "category": "security",
-      "region": "global",
-      "source": "Defense News Global",
-      "publishedAt": "2026-12-28T19:08:23.000Z",
-      "priority": "high",
-      "summary": "Gen. Dan Caine confirmed Monday that intelligence and refueling aircraft were launched in support of the operation, while four F-35A Lightning fighter jets executed the strikes.",
-      "tags": [
-        "防务",
-        "战争安全",
-        "AI",
-        "火箭"
-      ],
-      "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/"
-    },
-    {
-      "id": "3050ecd79738a141",
-      "title": "Why zombie-ant corpses linger longer",
-      "category": "computing",
-      "region": "global",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T17:05:07.000Z",
-      "priority": "high",
-      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-      "tags": [
-        "计算机",
-        "科技",
-        "AI"
-      ],
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
-    },
-    {
-      "id": "25880a52f676b865",
-      "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
-      "category": "electronics",
-      "region": "global",
-      "source": "EE Times",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "priority": "high",
-      "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packa",
-      "tags": [
-        "芯片",
-        "电子工程",
-        "AI"
-      ],
-      "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/"
-    },
-    {
-      "id": "59b17599b793317d",
-      "title": "OpenSSH 10.7 释出",
-      "category": "computing",
-      "region": "domestic",
-      "source": "Solidot",
-      "publishedAt": "2026-12-28T15:54:00.000Z",
-      "priority": "high",
-      "summary": "OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥时默认类型改为 NIST P-384，并",
-      "tags": [
-        "计算机",
-        "开源",
-        "科技",
-        "AI"
-      ],
-      "url": "https://www.solidot.org/story?sid=86280"
-    },
-    {
-      "id": "1f716324e26562b6",
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "category": "aerospace",
-      "region": "global",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-28T15:25:51.000Z",
-      "priority": "high",
-      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-      "tags": [
-        "NASA",
-        "航天",
-        "卫星"
-      ],
-      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
-    },
-    {
-      "id": "a2986c31341590c4",
-      "title": "Here's when it may make sense to reduce your 401(k) contributions",
-      "category": "finance",
-      "region": "global",
-      "source": "CNBC Business",
-      "publishedAt": "2026-12-28T15:15:10.000Z",
-      "priority": "high",
-      "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
-      "tags": [
-        "金融",
-        "市场"
-      ],
-      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html"
-    },
-    {
-      "id": "3dcde3806eb1d35b",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "category": "computing",
-      "region": "global",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T15:13:05.000Z",
-      "priority": "high",
-      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-      "tags": [
-        "计算机",
-        "科技",
-        "AI"
-      ],
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
-    },
-    {
-      "id": "bece170f3a83bf6a",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "category": "aerospace",
-      "region": "global",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-28T15:13:01.000Z",
-      "priority": "normal",
-      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation j",
-      "tags": [
-        "NASA",
-        "航天"
-      ],
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
-    },
-    {
-      "id": "e4f45ab82befa314",
-      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-      "category": "electronics",
-      "region": "global",
-      "source": "IEEE Spectrum",
-      "publishedAt": "2026-12-28T15:00:03.000Z",
-      "priority": "high",
-      "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of researc",
-      "tags": [
-        "电子信息",
-        "工程",
-        "AI"
-      ],
-      "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
-    },
-    {
-      "id": "cc5cae8d482ab31f",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "category": "computing",
-      "region": "global",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T14:00:34.000Z",
-      "priority": "high",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "tags": [
-        "计算机",
-        "科技"
-      ],
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
-    },
-    {
-      "id": "0db5c4d7ae8df81e",
-      "title": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech",
-      "category": "security",
-      "region": "global",
-      "source": "Defense News Global",
-      "publishedAt": "2026-12-28T13:14:30.000Z",
-      "priority": "high",
-      "summary": "Builders at the Paris event said they came for reasons from just wanting to make something physical to finding a defense job, from supporting Ukraine to bolstering European resilie",
-      "tags": [
-        "防务",
-        "战争安全",
-        "AI"
-      ],
-      "url": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/"
     }
   ]
 }
